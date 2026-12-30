@@ -29,8 +29,9 @@ body:
     id: logs
     attributes:
       label: Logs
-      description: Full logs (at debug level if the project has one), errors and stack traces. Remove any credentials first.
-      render: text
+      description: >-
+        Full logs (at debug level if the project has one), errors and stack traces. Paste them in a code
+        block or attach a file. Remove any credentials first.
   - type: textarea
     id: investigation
     attributes:
