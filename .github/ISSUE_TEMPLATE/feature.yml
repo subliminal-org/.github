@@ -1,0 +1,39 @@
+name: Feature request
+description: Suggest a new behavior
+type: Feature
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What you are trying to do, and what gets in the way today.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Wanted behavior
+      description: What it should do, not how to build it.
+    validations:
+      required: true
+  - type: input
+    id: ai-usage
+    attributes:
+      label: AI usage disclosure
+      description: >-
+        NO, or YES with the model, its effort level and what it did. An issue written with AI describes the
+        problem and doesn't propose a fix.
+      placeholder: YES - Claude Opus 5.5 (high effort) helped debug and drafted this issue
+    validations:
+      required: true
+  - type: checkboxes
+    id: requirements
+    attributes:
+      label: Requirements
+      options:
+        - label: I searched the existing issues and this is not a duplicate
+          required: true
+        - label: >-
+            I have read and agree with the
+            [contributing guidelines](https://github.com/subliminal-org/.github/blob/main/CONTRIBUTING.md)
+          required: true

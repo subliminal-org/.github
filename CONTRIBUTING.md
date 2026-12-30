@@ -18,7 +18,7 @@ We recommend that you write your own issues, pull requests and code. If you use 
    Smaller, older and local models, and low or medium effort settings, are not accepted for code: they
    produce changes that look right and aren't, and reviewing those costs more time than they save. Editor
    autocomplete of a line or two is exempt.
-2. **Disclose it.** Fill in the AI usage disclosure in the pull request template (or add one to your issue)
+2. **Disclose it.** Fill in the AI usage disclosure in the pull request template or issue form
    with:
    - the model, e.g. `Claude Opus 5.5`
    - the effort level it ran at, e.g. `high`
