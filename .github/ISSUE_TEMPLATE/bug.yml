@@ -1,0 +1,60 @@
+name: Bug report
+description: Something doesn't work as expected
+type: Bug
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happens
+      description: The actual behavior, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: >-
+        The smallest command, code, input or configuration that shows the problem, and whether it fails every time
+        or only sometimes.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Versions and environment
+      description: The version of the project, of Python and of your operating system, and how you installed it.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Full logs (at debug level if the project has one), errors and stack traces. Remove any credentials first.
+      render: text
+  - type: textarea
+    id: investigation
+    attributes:
+      label: Investigation
+      description: >-
+        What you ruled out and how, and where the behavior breaks. Label anything you haven't verified.
+  - type: input
+    id: ai-usage
+    attributes:
+      label: AI usage disclosure
+      description: >-
+        NO, or YES with the model, its effort level and what it did. An issue written with AI describes the
+        problem and doesn't propose a fix.
+      placeholder: YES - Claude Opus 5.5 (high effort) helped debug and drafted this issue
+    validations:
+      required: true
+  - type: checkboxes
+    id: requirements
+    attributes:
+      label: Requirements
+      options:
+        - label: I searched the existing issues and this is not a duplicate
+          required: true
+        - label: >-
+            I have read and agree with the
+            [contributing guidelines](https://github.com/subliminal-org/.github/blob/main/CONTRIBUTING.md)
+          required: true
